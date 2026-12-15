@@ -33,7 +33,7 @@ st.set_page_config(
 st.title("🚨 Incident Runbook Toolkit")
 st.markdown(
     "**Turn incident signals into a runbook draft in under 10 seconds.**  \n"
-    "_Built to demonstrate: SRE · Incident Commander · Platform Engineer_"
+    "A small local demo with generated artifacts."
 )
 
 with st.expander("📖 Why this exists", expanded=True):
@@ -143,24 +143,5 @@ This is cosmetic, but the streaming effect lets you talk through the runbook wit
 
 **Step 5 — Read the contract report.** This is the second-order artifact. The runbook handles *this*
 incident; the contract report makes *the next one* less likely.
-"""
-    )
-
-with st.expander("💼 What this proves about me"):
-    st.markdown(
-        """
-**For SRE roles:** I treat runbooks as software, not documents. Signal-driven generation means the
-runbook stays current as the system evolves — no stale wikis.
-
-**For Incident Commander roles:** I produce drafts the team can improve, not solo prose. The first 10
-minutes section is intentionally generic; the incident-specific section adapts to the actual signals.
-
-**For Platform Engineer roles:** Contract reports surface ownership gaps before they become next
-week's incident. Every recommended test is derived from a real boundary failure in the sample data.
-
----
-
-**Isaac Maya** — QA · Agentic AI · Data Quality  \n
-📧 theisaacmaya@icloud.com · 💼 [LinkedIn](https://linkedin.com/in/isaac-maya) · 🔗 [Source](https://github.com/isaac-maya/incident-runbook-toolkit) · 📝 [Essays](https://isaac-maya.github.io/essays/)
 """
     )

@@ -1,43 +1,26 @@
-# Platform / Infra Reliability Kit
+# Incident Runbook Toolkit
 
-🌐 **Live demo:** _coming soon — deploys to Hugging Face Spaces in Wave 3 rollout_
-
-This artifact turns incident signals into a runbook draft and a service-boundary contract report. It is designed to be reused for platform, API, infrastructure, and reliability roles where clear operational thinking matters more than a large demo.
+A small tool that turns incident signals into a runbook draft, a service-boundary contract report and recommended tests.
 
 ## Run
 
-**Interactive (Streamlit) — recommended:**
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+python3 runbook_generator.py     # regenerates sample_runbook.md and contract_report.md
+streamlit run app.py             # optional interactive view
 ```
-Pick a sample incident or build by signal selection. Generate. Three tabs (Runbook / Contract Report / Recommended Tests) with a streaming-text effect.
 
-**CLI batch run:**
-```bash
-python3 runbook_generator.py
-```
-Refreshes `sample_runbook.md` and `contract_report.md`.
+## What it shows
 
-## What It Demonstrates In 30 Seconds
+- Incident signals are mapped to concrete response steps.
+- The contract report names service-boundary risks and follow-up tests.
+- `sample_runbook.md` and `contract_report.md` are generated artifacts.
+- `incident_samples.json` contains synthetic sample incidents.
 
-- Incident signals become concrete response steps rather than abstract observability talk.
-- Reliability includes service-boundary contract confidence, not just uptime metrics.
-- The outputs are short enough for a hiring manager to skim and specific enough for an engineer to respect.
+## Limits
 
-## Company Hooks
+The samples are synthetic and the output is a draft for a human to review. It does not integrate with an incident platform.
 
-| Company | Angle |
-| --- | --- |
-| Pinterest | Platform reliability, service ownership, incident follow-through. |
-| Grafana | Observability-driven diagnosis and operational signal. |
-| Microsoft | API boundary confidence and developer-platform reliability. |
-| Amazon | Incident response, high-scale operational discipline, customer-impact reduction. |
-| 1Password | API/platform ecosystem reliability and safe contract evolution. |
-| OpenVPN | Network/service reliability and clear runbook communication. |
-| Wealthsimple | CI/CD and platform confidence for developer experience. |
-| Bosch | QA/reliability evidence for complex systems. |
+## License
 
-## Outreach Hook
-
-I built a small reliability artifact that turns incident signals into actionable runbooks and failure summaries. I thought it mapped well to the platform/reliability problems described in the role.
+MIT. See `LICENSE`.
